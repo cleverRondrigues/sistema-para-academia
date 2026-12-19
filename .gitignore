@@ -3,3 +3,7 @@ dist/
 *.spec
 __pycache__/
 alunos.db
+
+.venv/
+__pycache__/
+*.py[cod]
