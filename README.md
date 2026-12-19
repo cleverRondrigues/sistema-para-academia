@@ -10,6 +10,13 @@ Sistema desktop simples para gerenciar alunos de uma academia, desenvolvido em P
 - Consultar alunos pelo nome
 - Salvar os dados em um banco de dados local
 
+## 📸 Telas do sistema
+
+![Menu](screenshots/01-menu.png)
+![Cadastrar aluno](screenshots/02-cadastrar.png)
+![Lista de alunos](screenshots/03-lista.png)
+![Consultar aluno](screenshots/04-consultar.png)
+
 ## 🛠️ Tecnologias
 
 - **Python**
