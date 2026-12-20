@@ -4,10 +4,11 @@ Sistema desktop simples para gerenciar alunos de uma academia, desenvolvido em P
 
 ## ✨ Funcionalidades
 
-- Cadastrar alunos com nome, idade, peso e altura
+- Cadastrar alunos com nome, telefone (opcional), idade, peso e altura
 - Calcular o IMC e mostrar sua classificação
 - Listar todos os alunos cadastrados
-- Consultar alunos pelo nome
+- Consultar e buscar alunos pelo nome
+- Modo administrador
 - Salvar os dados em um banco de dados local
 
 ## 📸 Telas do sistema
@@ -28,7 +29,7 @@ Sistema desktop simples para gerenciar alunos de uma academia, desenvolvido em P
 1. Instale a dependência da interface:
 
 ```bash
-pip install customtkinter
+pip install -r requirements.txt
 ```
 
 2. Execute a interface:
@@ -42,9 +43,11 @@ O banco de dados `alunos.db` é criado automaticamente ao iniciar o sistema.
 ## 📁 Estrutura do projeto
 
 ```text
-sitema-para-academia/
+sistema-para-academia/
 ├── index.py       # Regras de negócio e acesso ao banco de dados
 ├── interface.py   # Telas e interação com o usuário
+├── requirements.txt
+├── screenshots/   # Prints das telas
 ├── .gitignore
 └── README.md
 ```
