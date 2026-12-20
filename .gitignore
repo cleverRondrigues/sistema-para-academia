@@ -1,9 +1,12 @@
+# Banco de dados local (nao versionar dados de alunos)
+alunos.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Build
 build/
 dist/
 *.spec
-__pycache__/
-alunos.db
-
-.venv/
-__pycache__/
-*.py[cod]
